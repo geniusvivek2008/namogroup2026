@@ -1,4 +1,4 @@
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/namogroupfoundat/public_html/
+    - export DEPLOYPATH=/home/namogroup2026/public_html/
     - /bin/cp -R * $DEPLOYPATH
